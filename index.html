@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tyronne portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e9eef0);--soft:light-dark(#5b6368,#9fb0b5);--teal:light-dark(#0b5d63,#3fb3b9);--tealbg:light-dark(#0b5d63,#0f3a3e);--rule:light-dark(#dde3e5,#24343a);--card:light-dark(#f4f7f7,#131e21);--pop:#ff7a59}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;line-height:1.05;margin:0;font-weight:700}
+a{color:var(--teal)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:"Libre Caslon Text",Georgia,serif;font-size:20px}
+nav div{display:flex;gap:6px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:8px;font-weight:500}
+nav a:hover,nav a:focus-visible{background:var(--card);outline:none}
+</style>
+<nav><div class="wrap"><b>Tyronne</b><div><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--tealbg);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5vw,52px);color:#fff}
+.hero p{font-size:17px;max-width:34em;color:#d6ecee}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:#bfe6e8;margin-bottom:14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none}
+.b1{background:var(--pop);color:#1a0d08}.b2{border:1.5px solid #9fd3d6;color:#fff}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.phones{display:flex;justify-content:center;align-items:flex-end;gap:clamp(8px,2vw,20px);padding-block:12px}
+.ph{width:clamp(96px,13vw,168px);aspect-ratio:9/19;background:#0a1416;border-radius:22px;padding:7px;box-shadow:0 24px 40px -12px rgba(0,0,0,.5),inset 0 0 0 1.5px #2f4a4e;position:relative}
+.ph:nth-child(2){transform:translateY(-22px)}
+.ph::before{content:"";position:absolute;top:11px;left:50%;width:30%;height:5px;margin-left:-15%;background:#0a1416;border-radius:4px;z-index:2}
+.scr{height:100%;border-radius:16px;overflow:hidden;padding:20px 8px 8px;display:flex;flex-direction:column;gap:5px;font-size:9px;line-height:1.2}
+.scr i{display:block;border-radius:5px}
+.cap{font-size:13px;text-align:center;color:#bfe6e8;margin-top:10px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero band">
+ <div class="wrap">
+  <div>
+   <span class="tag">Healthcare IT · Training · Builder</span>
+   <h1>I turn messy processes into tools people actually use.</h1>
+   <p>Health Information Management grad and Training Specialist who builds web apps on the side. I'm looking for Business Analyst and EHR Implementation roles where I can connect clinical workflows, data and the people who use them.</p>
+   <div class="btns"><a class="btn b1" href="#work">See my apps</a><a class="btn b2" href="#contact">Get in touch</a></div>
+  </div>
+  <div>
+   <div class="phones" id="phones"></div>
+   <div class="cap">App screens show sample data only.</div>
+  </div>
+ </div>
+</header>
+
+<style>
+.sec h2{font-size:clamp(32px,4vw,44px)}
+.lede{color:var(--soft);max-width:40em;margin:12px 0 0}
+.proj{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(20px,4vw,48px);padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--rule);align-items:start}
+.proj:first-of-type{margin-top:28px}
+.proj .ph{margin:0 auto;box-shadow:0 18px 30px -14px rgba(0,0,0,.35),inset 0 0 0 1.5px #2f4a4e;width:min(180px,100%)}
+.proj h3{font-size:clamp(28px,3vw,36px)}
+.kind{color:var(--teal);font-weight:600;font-size:14px;margin:8px 0 16px}
+.pb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0}
+.pb div{background:var(--card);border-radius:12px;padding:16px}
+.pb dt{font-weight:600;font-size:14px;color:var(--teal);margin-bottom:6px}
+.pb dd{margin:0;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:13px;padding:5px 11px;border-radius:999px;border:1px solid var(--rule);color:var(--soft)}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+.try{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;margin-top:18px;border-radius:10px;background:var(--teal);color:#fff;font-weight:600;text-decoration:none}
+.try:focus-visible{outline:3px solid var(--pop);outline-offset:2px}
+@media(max-width:820px){.pb{grid-template-columns:1fr}}
+@media(max-width:620px){.proj{grid-template-columns:1fr}}
+</style>
+<section class="sec band" id="work">
+ <div class="wrap">
+  <h2>Apps I've built</h2>
+  <p class="lede">Each one started with a problem I had myself. I scoped it, designed it and built it as a working web app in React and HTML.</p>
+  <div id="projects"></div>
+  
+ </div>
+</section>
+
+<style>
+.about{background:var(--card)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.about h2{font-size:clamp(32px,4vw,44px)}
+.facts{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.facts li{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:12px;padding-bottom:14px;border-bottom:1px solid var(--rule)}
+.facts b{color:var(--teal);font-size:14px}
+@media(max-width:720px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="about band" id="about">
+ <div class="wrap">
+  <div>
+   <h2>Why Healthcare IT</h2>
+   <p>My degree is in Health Information Management, so I know how health data is coded, stored and protected. As a Training Specialist, my job is figuring out where people get stuck in a system and fixing it.</p>
+   <p>Building these apps taught me the other half: turning a need into requirements, then into something that works. That's the job of a business analyst or implementation specialist.</p>
+  </div>
+  <ul class="facts">
+   <li><b>Education</b><span>B.S., Health Information Management, Southern University at New Orleans</span></li>
+   <li><b>Current role</b><span>Training Specialist (previously Client Services Agent)</span></li>
+   <li><b>Tools</b><span>Zendesk, React, HTML/CSS, Microsoft 365, AI-assisted development</span></li>
+   <li><b>Also</b><span>Licensed Property &amp; Casualty Insurance Adjuster</span></li>
+  </ul>
+ </div>
+</section>
+
+<style>
+.contact{background:var(--tealbg);color:#fff}
+.contact h2{font-size:clamp(32px,4vw,44px);color:#fff}
+.contact p{color:#d6ecee;max-width:36em}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;border:1.5px solid #9fd3d6;color:#fff;text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.links a.main{background:var(--pop);border-color:var(--pop);color:#1a0d08}
+.links a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+footer{padding:20px max(5vw,16px);font-size:13px;color:var(--soft);text-align:center}
+</style>
+<section class="contact band" id="contact">
+ <div class="wrap">
+  <h2>Let's talk</h2>
+  <p>Open to remote Business Analyst and EHR Implementation roles. The fastest way to reach me:</p>
+  <div class="links"><a class="main" href="mailto:tyronnenaia@gmail.com?subject=Resume%20request">Request my resume</a><a href="mailto:tyronnenaia@gmail.com">tyronnenaia@gmail.com</a><a href="https://www.linkedin.com/in/tyronne-narcisse-jr-b19870219" target="_blank" rel="noopener">LinkedIn</a></div>
+ </div>
+</section>
+<footer>© 2026 Tyronne · Designed and built with AI-assisted development</footer>
+
+<script>
+{
+const screens={
+ plate:`<div class="scr" style="background:#fff8f2;color:#3a2a20"><b style="font-size:10px">Weekly Plate</b>${['Mon','Tue','Wed','Thu','Fri'].map((d,i)=>`<div style="display:flex;gap:5px;align-items:center"><span style="width:20px">${d}</span><i style="flex:1;height:14px;background:${['#ffcfb8','#cfe8c4','#ffe3a3','#f7c1cc','#c9e2f0'][i]}"></i></div>`).join('')}<b style="margin-top:4px">Grocery list</b>${[70,55,80,45].map(w=>`<i style="height:5px;width:${w}%;background:#e6d6ca"></i>`).join('')}<i style="margin-top:auto;height:18px;background:#ff7a59"></i></div>`,
+ lift:`<div class="scr" style="background:#10171a;color:#e8f1f2"><b style="font-size:10px">Today: Push</b><div style="display:flex;gap:4px">${['Chest','Shoulders','Triceps'].map(m=>`<span style="background:#1f3a3e;color:#8fe0e4;padding:2px 4px;border-radius:4px;font-size:7px">${m}</span>`).join('')}</div>${['Bench press','Incline DB','OHP','Lateral raise','Dips'].map(e=>`<div style="background:#18262a;border-radius:5px;padding:5px"><div>${e}</div><div style="color:#8aa;font-size:7.5px">3 × 10</div></div>`).join('')}<i style="margin-top:auto;height:18px;background:#3fb3b9"></i></div>`,
+ cycle:`<div class="scr" style="background:#fbf3f6;color:#4a2233;align-items:center"><b style="font-size:10px;align-self:flex-start">Cycle Keeper</b><svg viewBox="0 0 100 100" style="width:80%;margin:4px 0"><circle cx="50" cy="50" r="38" fill="none" stroke="#f1dbe4" stroke-width="11"/><circle cx="50" cy="50" r="38" fill="none" stroke="#e0567f" stroke-width="11" stroke-dasharray="40 999" transform="rotate(-90 50 50)" stroke-linecap="round"/><circle cx="50" cy="50" r="38" fill="none" stroke="#f2a5bd" stroke-width="11" stroke-dasharray="30 999" stroke-dashoffset="-110" transform="rotate(-90 50 50)" stroke-linecap="round"/><text x="50" y="48" text-anchor="middle" font-size="16" font-weight="700" fill="#4a2233">Day 9</text><text x="50" y="62" text-anchor="middle" font-size="8" fill="#8a5a6d">of 28</text></svg><div style="display:grid;grid-template-columns:repeat(7,1fr);gap:2px;width:100%">${Array.from({length:21},(_,i)=>`<i style="aspect-ratio:1;background:${i<5?'#e0567f':i>11&&i<17?'#f6c9d7':'#efe2e8'}"></i>`).join('')}</div></div>`
+};
+const P=[
+ {k:'plate',n:'Weekly Plate',kind:'AI meal planner, inspired by Potto',url:'https://claude.ai/public/artifacts/87d3f844-6967-405b-a842-e984da7c2a81',
+  prob:'Meal-planning apps like Potto charge a weekly subscription, and users complain that the plans go over budget or ignore their filters.',
+  built:'You enter your store, weekly budget, diet and how many people you\'re feeding. AI builds breakfast, lunch and dinner for each day, with step-by-step cooking instructions. It also makes a receipt-style shopping list with live-searched prices, has a pantry search that finds real recipes from what you already have, and links out to meal-prep ideas.',
+  learn:'Building on an AI API: retrying when the server is busy, repairing cut-off responses, and dropping a 7-day option that made results unreliable.',
+  tech:['HTML/CSS/JS','Claude API','Live web search','Serving scaler']},
+ {k:'lift',n:'Workout Generator',kind:'Strength training app, Fitbod-style',url:'https://claude.ai/public/artifacts/d2b100b9-3c22-47cc-994d-bb6445fc837c',
+  prob:'Apps that build your workout for you are paywalled, and beginners need form guidance and a reason to keep adding weight.',
+  built:'You pick a goal (fat loss, muscle, strength or endurance) and muscle groups. It builds a session from a 39-exercise library with form cues and start and finish photos, then logs your sets with a rest timer. When you hit your targets, it suggests about 5% more weight. It can also plan a 3-day Push/Pull/Legs split.',
+  learn:'Real QA: headless-browser testing caught bugs that a basic syntax check missed, like exercises on the wrong day. I also protected saved data from corruption and cut the file size by more than half.',
+  tech:['React','Progressive overload','Automated testing','Local data storage']},
+ {k:'cycle',n:'Cycle Keeper',kind:'Period and cycle tracking app',url:'https://claude.ai/artifact/JThRtbPyXUkNq4oH5aLr88',
+  prob:'Most period apps bury the basics under ads and upsells, and they collect sensitive health data that people would rather keep private.',
+  built:'A tracker with a cycle ring that counts down to the next period. Predictions average your last six cycles, and the calendar shows logged, predicted and estimated fertile days. It also keeps a full history of cycle and period lengths, and data saves privately to your account with an on-device fallback.',
+  learn:'Turning health data into clear predictions, handling edge cases like irregular cycles and bad dates, and designing around privacy from the start.',
+  tech:['HTML/CSS/JS','Prediction logic','Private cloud sync','Input validation']}
+];
+document.getElementById('phones').innerHTML=P.map(p=>`<div><div class="ph">${screens[p.k]}</div><div class="cap">${p.n}</div></div>`).join('');
+document.getElementById('projects').innerHTML=P.map(p=>`<article class="proj"><div class="ph">${screens[p.k]}</div><div><h3>${p.n}</h3><div class="kind">${p.kind}</div><dl class="pb"><div><dt>The problem</dt><dd>${p.prob}</dd></div><div><dt>What I built</dt><dd>${p.built}</dd></div><div><dt>What I learned</dt><dd>${p.learn}</dd></div></dl><div class="chips">${p.tech.map(t=>`<span>${t}</span>`).join('')}</div>${p.url?`<a class="try" href="${p.url}" target="_blank" rel="noopener">Try ${p.n}</a>`:''}</div></article>`).join('');
+}
+</script>
+</body>
+</html>
